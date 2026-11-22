@@ -626,6 +626,21 @@ a.expo-card{text-decoration:none;color:inherit;}
 .expo-logo{display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid var(--line);height:150px;padding:18px;margin-bottom:16px;overflow:hidden;}
 .expo-logo img{max-height:110px;max-width:100%;object-fit:contain;}
 .expo-card{text-decoration:none;color:inherit;}
+
+/* ==== 数字排版统一：电话等数字使用等高、等宽数字，保证工整对齐 ==== */
+.head-phone{
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  font-weight:500;letter-spacing:.055em;
+  font-variant-numeric:lining-nums tabular-nums;
+  font-feature-settings:"lnum" 1,"tnum" 1;
+}
+.head-phone svg{opacity:.9;}
+.m-foot,.footer-bottom,.ci b,.info-row b,.case-count,.sched-date,.tel-num{
+  font-variant-numeric:lining-nums tabular-nums;
+  font-feature-settings:"lnum" 1,"tnum" 1;
+}
+.sched-date,.case-count{font-family:"Times New Roman",Georgia,serif;}
+.footer-bottom span,.m-foot{letter-spacing:.02em;}
 </style>
 </head>
 <body>

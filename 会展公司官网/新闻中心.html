@@ -611,6 +611,21 @@ body.nav-open .menu-btn i{background:#fff;}
   .info-row{grid-template-columns:170px minmax(0,1fr);align-items:baseline;gap:20px;padding:16px 0;}
 }
 
+
+/* ==== 数字排版统一：电话等数字使用等高、等宽数字，保证工整对齐 ==== */
+.head-phone{
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  font-weight:500;letter-spacing:.055em;
+  font-variant-numeric:lining-nums tabular-nums;
+  font-feature-settings:"lnum" 1,"tnum" 1;
+}
+.head-phone svg{opacity:.9;}
+.m-foot,.footer-bottom,.ci b,.info-row b,.case-count,.sched-date,.tel-num{
+  font-variant-numeric:lining-nums tabular-nums;
+  font-feature-settings:"lnum" 1,"tnum" 1;
+}
+.sched-date,.case-count{font-family:"Times New Roman",Georgia,serif;}
+.footer-bottom span,.m-foot{letter-spacing:.02em;}
 </style>
 </head>
 <body>
